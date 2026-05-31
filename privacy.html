@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - ScanKit: PDF Document Scanner</title>
+    <meta name="description"
+        content="Privacy Policy for ScanKit: PDF Document Scanner app. Understand how we collect, use, and protect your data.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ios-blue: #007AFF;
+            --ios-blue-dark: #0056CC;
+            --ios-indigo: #5856D6;
+            --ios-teal: #5AC8FA;
+            --ios-green: #34C759;
+            --ios-orange: #FF9500;
+            --bg: #F2F2F7;
+            --card-bg: #FFFFFF;
+            --card-bg-grouped: #FFFFFF;
+            --text-primary: #1C1C1E;
+            --text-secondary: #8E8E93;
+            --text-tertiary: #AEAEB2;
+            --separator: rgba(60, 60, 67, 0.1);
+            --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.06), 0 0 1px rgba(0, 0, 0, 0.08);
+            --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.08), 0 0 1px rgba(0, 0, 0, 0.1);
+            --radius-card: 16px;
+            --radius-section: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 3rem 1.25rem 4rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            animation: fadeInDown 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            background: linear-gradient(145deg, var(--ios-blue), var(--ios-indigo));
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+        }
+
+        .app-icon svg {
+            width: 36px;
+            height: 36px;
+            fill: white;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--text-primary);
+            letter-spacing: -0.5px;
+        }
+
+        h1 {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .last-updated {
+            font-size: 0.8rem;
+            color: var(--text-tertiary);
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.7s ease-out 0.3s both;
+            background: var(--card-bg);
+            border-radius: var(--radius-section);
+            padding: 4px;
+            box-shadow: var(--shadow-card);
+            max-width: 320px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0;
+            padding: 0.5rem 1.25rem;
+            border-radius: 8px;
+            transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            flex: 1;
+            text-align: center;
+            color: var(--text-secondary);
+            text-decoration: none;
+            border: none;
+        }
+
+        nav a.active {
+            background: var(--ios-blue);
+            color: #FFFFFF;
+            box-shadow: 0 2px 8px rgba(0, 122, 255, 0.3);
+        }
+
+        nav a:hover:not(.active) {
+            color: var(--ios-blue);
+            background: rgba(0, 122, 255, 0.06);
+        }
+
+        main {
+            background: var(--card-bg);
+            border-radius: var(--radius-card);
+            padding: 2rem 1.5rem;
+            box-shadow: var(--shadow-card);
+            animation: fadeInUp 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.15s both;
+        }
+
+        section {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--separator);
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2::before {
+            content: "";
+            width: 3px;
+            height: 20px;
+            background: var(--ios-blue);
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.55;
+        }
+
+        li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 6px;
+            height: 6px;
+            background: var(--ios-blue);
+            border-radius: 50%;
+        }
+
+        .highlight {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--ios-blue);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--ios-blue-dark);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-bottom: 2rem;
+            color: var(--text-tertiary);
+            font-size: 0.8rem;
+            animation: fadeIn 0.7s ease-out 0.5s both;
+        }
+
+        footer p {
+            color: var(--text-tertiary);
+            font-size: 0.8rem;
+            margin-bottom: 0.25rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1rem 3rem;
+            }
+
+            main {
+                padding: 1.5rem 1.15rem;
+                border-radius: 14px;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.15rem;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --card-bg: #1C1C1E;
+                --text-primary: #F5F5F7;
+                --text-secondary: #98989D;
+                --text-tertiary: #636366;
+                --separator: rgba(255, 255, 255, 0.08);
+                --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.3), 0 0 1px rgba(255, 255, 255, 0.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14 2H6C4.9 2 4 2.9 4 4v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zM6 20V4h7v5h5v11H6zm2-6h8v2H8v-2zm0-3h8v2H8v-2z"/>
+                </svg>
+            </div>
+            <div class="logo">ScanKit</div>
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Effective Date: May 31, 2026</p>
+        </header>
+
+        <nav>
+            <a href="privacy.html" class="active">Privacy Policy</a>
+            <a href="terms.html">Terms of Use</a>
+        </nav>
+
+        <main>
+            <section id="introduction">
+                <h2>Introduction</h2>
+                <p>
+                    <span class="highlight">ScanKit - PDF Document Scanner</span> ("we," "our," or "us") is committed to
+                    protecting your privacy. This Privacy Policy explains how your personal information is collected,
+                    used, and disclosed by ScanKit.
+                </p>
+                <p>
+                    This Privacy Policy applies to our application and its associated subdomains (collectively, our
+                    "Service"). By accessing or using our Service, you signify that you have read, understood, and agree
+                    to our collection, storage, use, and disclosure of your personal information as described in this
+                    Privacy Policy and our Terms of Service.
+                </p>
+            </section>
+
+            <section id="definitions">
+                <h2>Definitions and Key Terms</h2>
+                <ul>
+                    <li><span class="highlight">Cookie:</span> A small amount of data generated by a website and saved
+                        by your web browser. Used to identify your browser, provide analytics, and remember preferences.
+                    </li>
+                    <li><span class="highlight">Company:</span> When this policy mentions "Company," "we," "us," or
+                        "our," it refers to <span class="highlight">Pravin Paghdal</span>, responsible for your
+                        information under this Privacy Policy.</li>
+                    <li><span class="highlight">Country:</span> Our home base, in this case, India.</li>
+                    <li><span class="highlight">Customer:</span> Refers to the company, organization or person that
+                        signs up to use the Service.</li>
+                    <li><span class="highlight">Device:</span> Any internet-connected device such as a phone, tablet, or
+                        computer used to access our Service.</li>
+                    <li><span class="highlight">IP address:</span> A number assigned to every device connected to the
+                        Internet, often used to identify the general location of the device.</li>
+                    <li><span class="highlight">Personnel:</span> Individuals employed by us or under contract to
+                        perform a service on our behalf.</li>
+                    <li><span class="highlight">Personal Data:</span> Any information that allows for the identification
+                        or identifiability of a natural person.</li>
+                    <li><span class="highlight">Third-party service:</span> Refers to advertisers, contest sponsors, and
+                        promotional partners who provide content or services.</li>
+                </ul>
+            </section>
+
+            <section id="information-collection">
+                <h2>What Information Do We Collect?</h2>
+                <p>We collect information from you when you visit our service, register, place an order, or interact
+                    with our features.</p>
+                <ul>
+                    <li><span class="highlight">Camera Access:</span> Required to scan documents using your device camera. Images are processed
+                        locally on your device and are never uploaded to any server.</li>
+                    <li><span class="highlight">Photo Library Access:</span> Required to import images from your photo library for creating PDFs or scanning documents from saved photos.</li>
+                    <li><span class="highlight">Storage & Files Access:</span> Required to save, manage, and export scanned PDF documents and files on your device.</li>
+                    <li><span class="highlight">Usage Data:</span> Non-personal information like device types and app
+                        usage patterns collected via Firebase Analytics.</li>
+                </ul>
+            </section>
+
+            <section id="local-processing">
+                <h2>On-Device Processing</h2>
+                <p>
+                    <span class="highlight">ScanKit</span> processes all your documents, images, and PDF files entirely on your device. No scanned documents, created PDFs, annotations, signatures, or any document content is ever transmitted to our servers or any third-party API. Your documents remain private and under your full control at all times.
+                </p>
+                <p>
+                    Our OCR (Optical Character Recognition) functionality also operates entirely on-device, ensuring that the text extracted from your scanned documents is never sent externally.
+                </p>
+            </section>
+
+            <section id="third-party-info">
+                <h2>Information from Third Parties</h2>
+                <p>
+                    We receive some information from third parties when you contact us. For example, if you submit your
+                    email address to express interest, we may receive information from automated fraud detection
+                    services. We also occasionally collect information made publicly available on social media websites,
+                    which you can control through your privacy settings on those platforms.
+                </p>
+            </section>
+
+            <section id="third-party-services">
+                <h2>Third-Party Services</h2>
+                <p>Our app uses the following third-party services:</p>
+                <ul>
+                    <li><span class="highlight">Google Firebase Analytics:</span> Used to collect anonymous usage data and app performance metrics to help us improve the app experience. Firebase may collect device identifiers and usage statistics.</li>
+                    <li><span class="highlight">Google AdMob:</span> Used to display advertisements within the app. AdMob may collect device information and use advertising identifiers to serve relevant ads. You can opt out of personalized ads through your device settings.</li>
+                </ul>
+            </section>
+
+            <section id="information-usage">
+                <h2>How Do We Use Your Information?</h2>
+                <p>Any of the information we collect may be used in the following ways:</p>
+                <ul>
+                    <li>To personalize your experience and respond to individual needs.</li>
+                    <li>To improve our service offerings based on your feedback.</li>
+                    <li>To improve customer service and support needs.</li>
+                    <li>To process transactions or provide requested features.</li>
+                    <li>To administer promotions, surveys, or other site features.</li>
+                    <li>To send periodic updates and system notifications.</li>
+                </ul>
+            </section>
+
+            <section id="sharing">
+                <h2>Sharing Your Information</h2>
+                <p>
+                    We may share non-personal information with advertisers, contest sponsors, and marketing partners. We
+                    also engage trusted third-party service providers (hosting, database management, etc.) who may
+                    handle your information to perform services for us.
+                </p>
+                <p>
+                    We may disclose information to government or law enforcement officials if required by law or to
+                    protect our rights and interests.
+                </p>
+            </section>
+
+            <section id="data-retention">
+                <h2>Data Retention</h2>
+                <p>
+                    We retain your Personal Data only for as long as is necessary for the purposes set out in this
+                    Privacy Policy. We will retain and use your information to the extent necessary to comply with legal
+                    obligations, resolve disputes, and enforce our agreements.
+                </p>
+            </section>
+
+            <section id="security">
+                <h2>Security Measures</h2>
+                <p>
+                    We implement physical, electronic, and managerial procedures to safeguard your information. We use
+                    <span class="highlight">Secure Socket Layer (SSL)</span> technology for transmitting sensitive data.
+                    However, neither people nor security systems are foolproof, and we cannot guarantee absolute
+                    security.
+                </p>
+            </section>
+
+            <section id="cookies">
+                <h2>Cookies & Advertising</h2>
+                <p>
+                    We use "Cookies" to identify the areas of our website that you have visited and to personalize
+                    content. Most browsers allow you to disable Cookies, though this may limit functionality.
+                </p>
+                <p>
+                    <span class="highlight">Advertising:</span> We work to ensure ads are safe and relevant. Cookies
+                    help make advertising more effective for advertisers to reach their audience and track performance.
+                </p>
+                <p>
+                    <span class="highlight">Remarketing:</span> We may use remarketing services to serve ads across the
+                    internet to people who have previously visited our Service.
+                </p>
+            </section>
+
+            <section id="sale-business">
+                <h2>Sale of Business</h2>
+                <p>
+                    We reserve the right to transfer information to a third party in the event of a sale, merger, or
+                    transfer of assets, provided the third party agrees to adhere to the terms of this Privacy Policy.
+                </p>
+            </section>
+
+            <section id="affiliates">
+                <h2>Affiliates</h2>
+                <p>
+                    We may disclose information to our Corporate Affiliates (entities that control, are controlled by,
+                    or are under common control with us), who will treat your information in accordance with this
+                    policy.
+                </p>
+            </section>
+
+            <section id="governing-law">
+                <h2>Governing Law</h2>
+                <p>
+                    The laws of India, excluding its conflicts of law rules, shall govern this Agreement and your use of
+                    our Service.
+                </p>
+            </section>
+
+            <section id="gdpr">
+                <h2>GDPR & EEA Residents</h2>
+                <p>
+                    For EEA residents, we explain how and why data is collected and protected under GDPR. You have the
+                    right to access, update, retrieve, and remove your personal data. We process data in a fair, legal,
+                    and transparent way.
+                </p>
+            </section>
+
+            <section id="california">
+                <h2>California Privacy Rights (CCPA/CalOPPA)</h2>
+                <p>
+                    California residents have the right to know what personal information is collected, the right to
+                    equal service, and the right to request deletion of their data. We do not sell our users' Personal
+                    Information.
+                </p>
+            </section>
+
+            <section id="children">
+                <h2>Children's Privacy</h2>
+                <p>
+                    Our Service is not directed to children under the age of 13. We do not knowingly collect personally identifiable information from children under 13. If you are a parent or guardian and
+                    become aware that your child has provided us with Personal Data without your consent, please contact us
+                    so we can take steps to remove such information.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <p>
+                    Email: <a href="mailto:pravinpaghdal24@gmail.com">pravinpaghdal24@gmail.com</a>
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Pravin Paghdal. All Rights Reserved.</p>
+            <p>ScanKit - PDF Document Scanner</p>
+        </footer>
+    </div>
+</body>
+
+</html>

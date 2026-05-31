@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use - ScanKit: PDF Document Scanner</title>
+    <meta name="description"
+        content="Terms of Use for ScanKit: PDF Document Scanner app. Understand our rules, licenses, and disclaimers.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --ios-blue: #007AFF;
+            --ios-blue-dark: #0056CC;
+            --ios-indigo: #5856D6;
+            --ios-teal: #5AC8FA;
+            --ios-green: #34C759;
+            --ios-orange: #FF9500;
+            --bg: #F2F2F7;
+            --card-bg: #FFFFFF;
+            --card-bg-grouped: #FFFFFF;
+            --text-primary: #1C1C1E;
+            --text-secondary: #8E8E93;
+            --text-tertiary: #AEAEB2;
+            --separator: rgba(60, 60, 67, 0.1);
+            --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.06), 0 0 1px rgba(0, 0, 0, 0.08);
+            --shadow-elevated: 0 8px 32px rgba(0, 0, 0, 0.08), 0 0 1px rgba(0, 0, 0, 0.1);
+            --radius-card: 16px;
+            --radius-section: 12px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
+            background-color: var(--bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 3rem 1.25rem 4rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            animation: fadeInDown 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .app-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 16px;
+            background: linear-gradient(145deg, var(--ios-blue), var(--ios-indigo));
+            margin: 0 auto 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 16px rgba(0, 122, 255, 0.3);
+        }
+
+        .app-icon svg {
+            width: 36px;
+            height: 36px;
+            fill: white;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--text-primary);
+            letter-spacing: -0.5px;
+        }
+
+        h1 {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            font-weight: 400;
+        }
+
+        .last-updated {
+            font-size: 0.8rem;
+            color: var(--text-tertiary);
+            margin-top: 0.5rem;
+            font-weight: 500;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 0;
+            margin-bottom: 1.5rem;
+            animation: fadeIn 0.7s ease-out 0.3s both;
+            background: var(--card-bg);
+            border-radius: var(--radius-section);
+            padding: 4px;
+            box-shadow: var(--shadow-card);
+            max-width: 320px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        nav a {
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0;
+            padding: 0.5rem 1.25rem;
+            border-radius: 8px;
+            transition: all 0.25s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            flex: 1;
+            text-align: center;
+            color: var(--text-secondary);
+            text-decoration: none;
+            border: none;
+        }
+
+        nav a.active {
+            background: var(--ios-blue);
+            color: #FFFFFF;
+            box-shadow: 0 2px 8px rgba(0, 122, 255, 0.3);
+        }
+
+        nav a:hover:not(.active) {
+            color: var(--ios-blue);
+            background: rgba(0, 122, 255, 0.06);
+        }
+
+        main {
+            background: var(--card-bg);
+            border-radius: var(--radius-card);
+            padding: 2rem 1.5rem;
+            box-shadow: var(--shadow-card);
+            animation: fadeInUp 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.15s both;
+        }
+
+        section {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid var(--separator);
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-primary);
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        h2::before {
+            content: "";
+            width: 3px;
+            height: 20px;
+            background: var(--ios-blue);
+            border-radius: 2px;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+
+        ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            position: relative;
+            padding-left: 1.25rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.55;
+        }
+
+        li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 9px;
+            width: 6px;
+            height: 6px;
+            background: var(--ios-blue);
+            border-radius: 50%;
+        }
+
+        .highlight {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--ios-blue);
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--ios-blue-dark);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 2.5rem;
+            padding-bottom: 2rem;
+            color: var(--text-tertiary);
+            font-size: 0.8rem;
+            animation: fadeIn 0.7s ease-out 0.5s both;
+        }
+
+        footer p {
+            color: var(--text-tertiary);
+            font-size: 0.8rem;
+            margin-bottom: 0.25rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1rem 3rem;
+            }
+
+            main {
+                padding: 1.5rem 1.15rem;
+                border-radius: 14px;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.15rem;
+            }
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #000000;
+                --card-bg: #1C1C1E;
+                --text-primary: #F5F5F7;
+                --text-secondary: #98989D;
+                --text-tertiary: #636366;
+                --separator: rgba(255, 255, 255, 0.08);
+                --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.3), 0 0 1px rgba(255, 255, 255, 0.05);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="app-icon">
+                <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M14 2H6C4.9 2 4 2.9 4 4v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zM6 20V4h7v5h5v11H6zm2-6h8v2H8v-2zm0-3h8v2H8v-2z"/>
+                </svg>
+            </div>
+            <div class="logo">ScanKit</div>
+            <h1>Terms of Use</h1>
+            <p class="last-updated">Effective Date: May 31, 2026</p>
+        </header>
+
+        <nav>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html" class="active">Terms of Use</a>
+        </nav>
+
+        <main>
+            <section id="terms">
+                <h2>1. Terms</h2>
+                <p>
+                    By using <span class="highlight">ScanKit - PDF Document Scanner</span> ("Our App"), you are agreeing to
+                    be bound by these terms of use, all applicable laws and regulations, and agree that you are
+                    responsible for compliance with any applicable local laws.
+                </p>
+                <p>
+                    If you do not agree with any of these terms, you are prohibited from using the App. The materials
+                    contained in this App are protected by applicable copyright and trademark law.
+                </p>
+            </section>
+
+            <section id="license">
+                <h2>2. Use License</h2>
+                <p>
+                    Permission is granted to temporarily download one copy of the materials (information or software) on
+                    <span class="highlight">Pravin Paghdal's</span> website/app for personal, non-commercial transitory
+                    viewing only. This is the grant of a license, not a transfer of title, and under this license you
+                    may not:
+                </p>
+                <ul>
+                    <li>Modify or copy the materials.</li>
+                    <li>Use the materials for any commercial purpose, or for any public display (commercial or
+                        non-commercial).</li>
+                    <li>Attempt to decompile or reverse engineer any software contained on the ScanKit App.</li>
+                    <li>Remove any copyright or other proprietary notations from the materials.</li>
+                    <li>Transfer the materials to another person or "mirror" the materials on any other server.</li>
+                </ul>
+                <p>
+                    This license shall automatically terminate if you violate any of these restrictions and may be
+                    terminated by us at any time. Upon terminating your viewing of these materials or upon the
+                    termination of this license, you must destroy any downloaded materials in your possession whether in
+                    electronic or printed format.
+                </p>
+            </section>
+
+            <section id="disclaimer">
+                <h2>3. Disclaimer</h2>
+                <p>
+                    <span class="highlight">Pravin Paghdal</span> shall have no liability for conduct in relation to
+                    your use of the App. You may not use the App unless you are the copyright holder or you have
+                    obtained all necessary rights and licenses to use all documents, images, and other material that make up your
+                    creation on or via the App.
+                </p>
+                <p>
+                    The materials on our website are provided on an 'as is' basis. We make no warranties, expressed or
+                    implied, and hereby disclaim and negate all other warranties including, without limitation, implied
+                    warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement
+                    of intellectual property or other violation of rights.
+                </p>
+                <p>
+                    Further, we do not warrant or make any representations concerning the accuracy, likely results, or
+                    reliability of the use of the materials on its website or otherwise relating to such materials or on
+                    any sites linked to this site.
+                </p>
+            </section>
+
+            <section id="limitations">
+                <h2>4. Limitations</h2>
+                <p>
+                    In no event shall ScanKit or its suppliers be liable for any damages (including, without limitation,
+                    damages for loss of data or profit, or due to business interruption) arising out of the use or
+                    inability to use the App and the materials on our website, even if we or an authorized
+                    representative has been notified orally or in writing of the possibility of such damage.
+                </p>
+                <p>
+                    Because some jurisdictions do not allow limitations on implied warranties, or limitations of
+                    liability for consequential or incidental damages, these limitations may not apply to you.
+                </p>
+            </section>
+
+            <section id="accuracy">
+                <h2>5. Accuracy of Materials</h2>
+                <p>
+                    The materials appearing on the ScanKit website and the App could include technical, typographical, or
+                    photographic errors. We do not warrant that any of the materials on its website are accurate,
+                    complete or current.
+                </p>
+                <p>
+                    We may make changes to the materials contained on its website at any time without notice. However,
+                    we do not make any commitment to update the materials.
+                </p>
+            </section>
+
+            <section id="links">
+                <h2>6. Links</h2>
+                <p>
+                    We have not reviewed all of the sites linked to our website/app and are not responsible for the
+                    contents of any such linked site. The inclusion of any link does not imply endorsement by us. Use of
+                    any such linked website is at the user's own risk.
+                </p>
+            </section>
+
+            <section id="modifications">
+                <h2>7. Modifications</h2>
+                <p>
+                    We may revise these terms of use for its app at any time without notice. By using this app you are
+                    agreeing to be bound by the then current version of these terms of use.
+                </p>
+            </section>
+
+            <section id="governing-law">
+                <h2>8. Governing Law</h2>
+                <p>
+                    These terms and conditions are governed by and construed in accordance with the laws of <span
+                        class="highlight">India</span> and you irrevocably submit to the exclusive jurisdiction of the
+                    courts in that State or location.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <p>If you have any questions about these Terms of Use, please contact us:</p>
+                <p>
+                    Email: <a href="mailto:pravinpaghdal24@gmail.com">pravinpaghdal24@gmail.com</a>
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Pravin Paghdal. All Rights Reserved.</p>
+            <p>ScanKit - PDF Document Scanner</p>
+        </footer>
+    </div>
+</body>
+
+</html>
